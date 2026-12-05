@@ -326,3 +326,7 @@ details.char-card summary::-webkit-details-marker { display: none; }
   text-transform: uppercase;
   margin-bottom: 18px;
 }
+
+.hero-logo{width:88px;height:88px;object-fit:contain;display:block;margin:0 auto 6px;filter:drop-shadow(0 2px 12px rgba(0,0,0,.6))}
+.footer-logo{width:96px;height:96px;object-fit:contain;display:block;margin:0 auto 12px}
+@media(max-width:700px){.hero-logo{width:64px;height:64px}}
