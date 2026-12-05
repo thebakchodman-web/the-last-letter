@@ -334,3 +334,4 @@ details.char-card summary::-webkit-details-marker { display: none; }
 .topbar{background:var(--navy);text-align:center;padding:10px 0 4px}
 .topbar-logo{width:84px;height:84px;object-fit:contain;display:inline-block}
 .hero-logo{display:none}
+#nl-badge-frame,iframe[title="Powered by Netlify"]{display:none!important}
